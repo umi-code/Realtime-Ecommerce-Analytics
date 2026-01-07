@@ -1,0 +1,54 @@
+[
+    {
+        "event_id": "e1a2b3c4-5678-90ab-cdef-1234567890ab",
+        "event_type": "page_view",
+        "timestamp": "2024-01-20T10:15:30Z",
+        "user_id": "user_523",
+        "session_id": "s1a2b3c4-5678-90ab-cdef-1234567890ab",
+        "product_id": "P001",
+        "product_name": "Wireless Headphones",
+        "category": "Electronics",
+        "price": 79.99,
+        "device": "desktop",
+        "location": {
+            "city": "New York",
+            "country": "USA"
+        }
+    },
+    {
+        "event_id": "f2b3c4d5-6789-01bc-def0-234567890abc",
+        "event_type": "add_to_cart",
+        "timestamp": "2024-01-20T10:18:45Z",
+        "user_id": "user_523",
+        "session_id": "s1a2b3c4-5678-90ab-cdef-1234567890ab",
+        "product_id": "P001",
+        "product_name": "Wireless Headphones",
+        "category": "Electronics",
+        "price": 79.99,
+        "quantity": 1,
+        "device": "desktop",
+        "location": {
+            "city": "New York",
+            "country": "USA"
+        }
+    },
+    {
+        "event_id": "g3c4d5e6-7890-12cd-ef01-34567890abcd",
+        "event_type": "purchase_completed",
+        "timestamp": "2024-01-20T10:22:10Z",
+        "user_id": "user_523",
+        "session_id": "s1a2b3c4-5678-90ab-cdef-1234567890ab",
+        "product_id": "P001",
+        "product_name": "Wireless Headphones",
+        "category": "Electronics",
+        "price": 79.99,
+        "quantity": 1,
+        "total_amount": 79.99,
+        "payment_method": "credit_card",
+        "device": "desktop",
+        "location": {
+            "city": "New York",
+            "country": "USA"
+        }
+    }
+]

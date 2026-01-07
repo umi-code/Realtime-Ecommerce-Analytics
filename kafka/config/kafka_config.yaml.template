@@ -1,0 +1,50 @@
+# Kafka Configuration Template
+# Copy to kafka_config.yaml and update with your values
+
+kafka:
+  bootstrap_servers:
+    - "your-msk-broker-1:9092"
+    - "your-msk-broker-2:9092"
+    - "your-msk-broker-3:9092"
+  
+  topics:
+    ecommerce_events:
+      name: "ecommerce-events"
+      partitions: 10
+      replication_factor: 3
+      retention_ms: 604800000  # 7 days
+      
+    sales_events:
+      name: "sales-events"
+      partitions: 5
+      replication_factor: 3
+      retention_ms: 604800000
+      
+    clickstream_events:
+      name: "clickstream-events"
+      partitions: 15
+      replication_factor: 3
+      retention_ms: 259200000  # 3 days
+  
+  producer:
+    acks: "all"
+    compression_type: "snappy"
+    batch_size: 16384
+    linger_ms: 10
+    buffer_memory: 33554432
+    
+  consumer:
+    group_id: "ecommerce-analytics"
+    auto_offset_reset: "earliest"
+    enable_auto_commit: true
+    auto_commit_interval_ms: 1000
+    max_poll_records: 500
+    session_timeout_ms: 30000
+
+security:
+  protocol: "SASL_SSL"
+  mechanism: "AWS_MSK_IAM"
+  
+monitoring:
+  enable_metrics: true
+  metrics_interval_seconds: 30

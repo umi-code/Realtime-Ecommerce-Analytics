@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# AWS
+.aws/
+*.pem
+*.key
+
+# Terraform
+*.tfstate
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+*.env
+config/*.yaml
+!config/*.yaml.template
+
+# Data
+data/output/
+*.parquet
+*.csv
+!data/sample/*.csv
+!data/sample/*.json
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS
+Thumbs.db

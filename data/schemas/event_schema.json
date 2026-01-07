@@ -1,0 +1,76 @@
+{
+    "type": "object",
+    "properties": {
+        "event_id": {
+            "type": "string",
+            "format": "uuid",
+            "description": "Unique event identifier"
+        },
+        "event_type": {
+            "type": "string",
+            "enum": [
+                "page_view",
+                "search",
+                "add_to_cart",
+                "remove_from_cart",
+                "checkout_initiated",
+                "purchase_completed",
+                "product_review"
+            ]
+        },
+        "timestamp": {
+            "type": "string",
+            "format": "date-time"
+        },
+        "user_id": {
+            "type": "string"
+        },
+        "session_id": {
+            "type": "string",
+            "format": "uuid"
+        },
+        "product_id": {
+            "type": "string"
+        },
+        "product_name": {
+            "type": "string"
+        },
+        "category": {
+            "type": "string"
+        },
+        "price": {
+            "type": "number",
+            "minimum": 0
+        },
+        "quantity": {
+            "type": "integer",
+            "minimum": 1
+        },
+        "device": {
+            "type": "string",
+            "enum": [
+                "desktop",
+                "mobile",
+                "tablet"
+            ]
+        },
+        "location": {
+            "type": "object",
+            "properties": {
+                "city": {
+                    "type": "string"
+                },
+                "country": {
+                    "type": "string"
+                }
+            }
+        }
+    },
+    "required": [
+        "event_id",
+        "event_type",
+        "timestamp",
+        "user_id",
+        "session_id"
+    ]
+}
